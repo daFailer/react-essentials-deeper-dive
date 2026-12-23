@@ -1,7 +1,7 @@
 interface TabsProps {
     children: React.ReactNode,
     buttons: React.ReactNode,
-    buttonsContainer?: any,
+    buttonsContainer?: React.ElementType,
 }
 
 export default function Tabs({children, buttons, buttonsContainer = 'menu'}: TabsProps): JSX.Element {

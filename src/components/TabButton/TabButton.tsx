@@ -1,9 +1,8 @@
 import './TabButton.scss';
 
-interface TabButtonProps {
+interface TabButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   children: React.ReactNode;
   isActive: boolean;
-  [key: string]: any;
 }
 
 export default function TabButton({children, isActive, ...props}: TabButtonProps) {
