@@ -1,7 +1,6 @@
-interface SectionProps {
+interface SectionProps extends React.HTMLAttributes<HTMLElement> {
     title: string,
     children: React.ReactNode,
-    [key: string]: any
 }
 
 export default function Section({title, children, ...props}: SectionProps): JSX.Element {
